@@ -1,0 +1,53 @@
+body{
+    background-image: url("https://assets.nflxext.com/ffe/siteui/vlv3/8d617e19-3c3c-4c28-8998-c9b14dbc7200/web/IN-en-20250901-TRIFECTA-perspective_48d84d4e-9558-46b8-a0f3-8b2dc8478431_large.jpg");
+}    
+#net{
+   color: red;
+}
+#b1{
+  background-color: red;
+  color: aliceblue;
+  width: 70px;
+  height: 25px;
+  margin-right: 50px;
+  margin-top: 25px;
+}
+div{
+  display: flex;
+}
+#language{
+  margin: 30px 50px 0px 700px;
+}
+#headingcentre{
+   margin: 50px 100px 0px 100px;
+   text-align: center;
+   color: aliceblue;
+   font-size: 50px;
+   font-weight: 2000;
+}
+h3,p{
+  color: aliceblue;
+  text-align: center;
+  font-weight: bold;
+}
+#headin{
+  padding: 0px 150px;
+  
+}
+#email{
+  text-align: center;
+  width: 350px;
+}
+#div1{
+  background-image: url(https://occ-0-3213-3646.1.nflxso.net/dnm/api/v6/mA…YPjg1G6GzZPMRODawEZXb_7Ks9Ryjl-xUANYCs.webp?r=d90;)
+}
+#b2{
+  background-color: red;
+  color: aliceblue;
+}
+#div4{
+  text-align: center;
+  width: 500px;
+  margin:0px 400px 0px 400px;
+  height: 50px;
+}
